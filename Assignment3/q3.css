@@ -1,0 +1,46 @@
+.demo{
+    text-align: center;
+    height: 700px;
+    background-color: rgb(221, 208, 208);
+    padding: 10px;
+}
+.product{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    margin: 3%;
+}
+.product div{
+    padding: 10px;
+    height: 450px;
+    width: 300px;
+    background-color: white;
+    border: 1 solid grey;
+}
+.product img{
+    height: 200px;
+    width: 220px;
+    padding: 10px;
+}
+.product hr{
+    color: black;
+}
+#price{
+    color: orange;
+    font-size: x-large;
+}
+.product div button{
+    width: 100px;
+    background-color: green;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+.product div button:hover{
+    background-color: blue;
+}
+p{
+    color: grey;
+}
